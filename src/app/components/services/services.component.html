@@ -1,0 +1,18 @@
+<section class="services section" id="services">
+  <div class="container">
+    <div class="section-title">
+      <h2>Our Practice Areas</h2>
+      <p>We offer a wide range of legal services to meet all your needs</p>
+    </div>
+    
+    <div class="services-grid">
+      <div class="service-card" *ngFor="let service of services">
+        <div class="service-icon">{{ service.icon }}</div>
+        <h3>{{ service.title }}</h3>
+        <p>{{ service.description }}</p>
+        <a href="#contact" class="service-link">Learn More →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
