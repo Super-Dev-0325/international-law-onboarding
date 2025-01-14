@@ -1,0 +1,26 @@
+<section class="team section" id="team">
+  <div class="container">
+    <div class="section-title">
+      <h2>Our Expert Team</h2>
+      <p>Meet the experienced attorneys dedicated to your success</p>
+    </div>
+    
+    <div class="team-grid">
+      <div class="team-card" *ngFor="let member of teamMembers">
+        <div class="team-image">
+          <div class="avatar">{{ member.image }}</div>
+        </div>
+        <div class="team-info">
+          <h3>{{ member.name }}</h3>
+          <p class="role">{{ member.role }}</p>
+          <p class="specialization">{{ member.specialization }}</p>
+          <div class="team-social">
+            <a href="#" aria-label="LinkedIn">LinkedIn</a>
+            <a href="#" aria-label="Email">Email</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
